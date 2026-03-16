@@ -1,0 +1,78 @@
+body{
+	background-color:pink;
+    color: rgb(30,30,30);
+    font-family: 'Lora' , 'serif;';
+    font-size: 17px; 
+    text-align: center; 
+}
+
+
+h1,h2{
+	font-family: 'Roboto' , 'sans-serif;'
+	text-align: center;
+}
+
+h1{
+	color: blueviolet;
+	font-weight: 900;
+	letter-spacing: 10px;
+	font-size: 30px;
+	text-align: center;
+}
+
+h2{
+	color: palevioletred;
+	font-size: 32px;
+	font-weight: bold;
+	text-align: center;
+}
+
+a{
+	text-decoration: none;
+	color: #6B72E1;
+	font-weight: 600;
+	font-size: 16px;
+	text-align: center;
+}
+
+a:hover{
+	color: yellow;
+	text-align: center;
+}
+
+
+@media (max-width: 960px) {
+  /* For a screen < 960px, this CSS will be read */
+  .container {
+    width: 700px;
+  }
+}
+@media (max-width: 720px) {
+  /* For a screen < 720px, this CSS will be read */
+  .container {
+    width: 500px;
+  }
+}
+@media (max-width: 540px) {
+  /* For a screen < 540px, this CSS will be read */
+  .container {
+    width: 300px;
+  }
+}
+/*colors and font*/
+
+p{
+	color : rgb(30,30,30);
+}
+
+ul{
+	color: rgb(30,30,30);
+}
+
+.image-ronde {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  text-align: center;
+  
